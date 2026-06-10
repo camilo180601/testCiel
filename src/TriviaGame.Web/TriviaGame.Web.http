@@ -1,0 +1,6 @@
+@TriviaGame.Web_HostAddress = http://localhost:5193
+
+GET {{TriviaGame.Web_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
